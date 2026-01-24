@@ -1,0 +1,9 @@
+[submodule "external/JUCE"]
+	path = external/JUCE
+	url = https://github.com/juce-framework/JUCE.git
+[submodule "external/pffft"]
+	path = external/pffft
+	url = https://bitbucket.org/jpommier/pffft.git
+[submodule "external/oscpack"]
+	path = external/oscpack
+	url = https://github.com/RossBencina/oscpack.git
