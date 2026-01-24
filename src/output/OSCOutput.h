@@ -116,7 +116,7 @@ private:
         char buffer[BUFFER_SIZE];
         osc::OutboundPacketStream p(buffer, BUFFER_SIZE);
 
-        p << osc::BeginBundle(osc::TimeTag::Immediately());
+        p << osc::BeginBundle();  // Default timeTag=1 means "immediately"
 
         // Master controls
         p << osc::BeginMessage("/lumina/master/intensity")
